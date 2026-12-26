@@ -1,0 +1,12 @@
+test_id,requirement,command_or_method,actual_result,status
+T01,Mock deterministic response,python -m unittest tests.test_backend.ProviderTests.test_mock_is_deterministic,Executed in package build: test passed.,PASS
+T02,Unknown provider rejected,python -m unittest tests.test_backend.ProviderTests.test_provider_selector_rejects_unknown,Executed in package build: test passed.,PASS
+T03,Missing OpenAI credential handled locally,python -m unittest tests.test_backend.ProviderTests.test_missing_openai_key_fails_before_network,Executed in package build: test passed.,PASS
+T04,Missing Gemini credential handled locally,python -m unittest tests.test_backend.ProviderTests.test_missing_gemini_key_fails_before_network,Executed in package build: test passed.,PASS
+T05,Independent conversation histories,python -m unittest tests.test_backend.ConversationTests.test_conversations_are_independent,Executed in package build: test passed.,PASS
+T06,Empty message rejected,python -m unittest tests.test_backend.ConversationTests.test_rejects_empty_message,Executed in package build: test passed.,PASS
+T07,Three stream chunks combine,python -m unittest tests.test_backend.StreamingTests.test_three_chunks_combine,Executed in package build: test passed.,PASS
+T08,Interrupted stream detected,python -m unittest tests.test_backend.StreamingTests.test_interrupted_stream_is_not_complete,Executed in package build: test passed.,PASS
+T09,Approved tool call succeeds,python -m unittest tests.test_backend.ToolTests.test_valid_tool_call,Executed in package build: test passed.,PASS
+T10,Unknown tool rejected,python -m unittest tests.test_backend.ToolTests.test_unknown_tool_rejected,Executed in package build: test passed.,PASS
+T11,Unknown room rejected,python -m unittest tests.test_backend.ToolTests.test_unknown_room_rejected,Executed in package build: test passed.,PASS

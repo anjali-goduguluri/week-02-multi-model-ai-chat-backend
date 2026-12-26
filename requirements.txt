@@ -1,0 +1,4 @@
+# Mock mode and tests use only the Python standard library.
+# Optional genuine providers:
+openai>=1.40.0
+google-genai>=1.0.0

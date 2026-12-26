@@ -1,0 +1,2 @@
+# No third-party test framework required; tests use unittest.
+-r requirements.txt
